@@ -2,7 +2,7 @@
 
 > **This one file is everything an AI session needs. Do not look for other instructions.**
 > The Owner's only command is **`go`**. On `go`, run Section 2, Step 1 to Step 6, with no further context from the Owner.
-> Parent directive: `PROJECT.md` in the private repo `program-hq`. Tier: 1: Ship. Ship deadline: 27 Dec 2026.
+> Parent directive: `PROJECT.md` in the private repo `program-hq`. Tier: 1: Ship. Ship deadline: 29 Dec 2026.
 
 ## STATE (update at check-in and check-out)
 
@@ -138,7 +138,7 @@ Environment notes (versions, commands that failed and why):
 
 **Mission.** Finish the Land Market prototype and put it in front of people: ULPIN verification via TinyFish evidence, ALU bundles, six fixed trade rules, testnet escrow settlement.
 
-**Ground truth (README and root `AGENTS.md`, read 27 Nov 2026).**
+**Ground truth (README and root `AGENTS.md`, read 29 Nov 2026).**
 - Built for Kritikal Hacks 2026 by Team Bace Hackers (Pratham Bansal, Yash Baghel). **Prototype only.** Demo records are fictional. A blockchain receipt is not a legal title transfer. See `docs/limitations.md`.
 - Status as of 20 Nov 2026: **37 of 43 roadmap tasks done (about 86%).** Open: **T3.1** live TinyFish proof (needs API key), **T6.3** Sepolia deployment (needs key), **T8.2** one-command demo runner, **T9.3-D** public deployment.
 - Modules: `frontend/` (React, TypeScript, Vite, MapLibre), `backend/` (FastAPI, PostgreSQL + PostGIS), `middleware/` (TinyFish service, Fastify, Hardhat, Solidity escrow on Sepolia), `docs/`, `scripts/`.
@@ -149,10 +149,10 @@ Environment notes (versions, commands that failed and why):
 **Existing engineering rules (they win on HOW to work in this repo).** The root `AGENTS.md` and the module `AGENTS.md` files define module boundaries, task-id order, `[]` / `**BLOCKED:**` marking, lead-owned `whole_plan.md` header, read-only generated doc copies (`npm run sync:docs`, `npm run check:docs`), and the module logs `log-f.md`, `log-b.md`, `log-m.md`. **Exception to "everything in this file":** when your task touches a module, also add the one-line module-log entry that `AGENTS.md` requires, and name it in your Work Log. This file stays the session record.
 - The root `AGENTS.md` "Current state" section is stale (4 Nov 2026 deadline, "nothing committed"). It is lead-owned: do not edit it, report it in Section 9.
 
-**Definition of done (27 Dec 2026).**
+**Definition of done (29 Dec 2026).**
 - DoD-1 T8.2 demo runner works from a clean checkout.
 - DoD-2 T9.3-D public deployment live following `docs/deployment.md`.
-- DoD-3 T3.1 and T6.3 done, or formally descoped in `docs/status.md` with the simulated-payment path (`docs/demo-payment-mode.md`) clearly labelled. **Cut-off 11 Dec 2026.**
+- DoD-3 T3.1 and T6.3 done, or formally descoped in `docs/status.md` with the simulated-payment path (`docs/demo-payment-mode.md`) clearly labelled. **Cut-off 13 Dec 2026.**
 - DoD-4 `npm run check:env` and `npm run check:docs` pass.
 - DoD-5 `docs/status.md` is current and `docs/limitations.md` stays linked from the README.
 - DoD-6 The disclaimers (fictional data, not legal title, KYC is a stub) are visible in the shipped demo.
